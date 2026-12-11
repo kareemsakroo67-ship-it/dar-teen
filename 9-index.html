@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دار طين — فخار وحاجات مصنوعة بالإيد</title>
+<meta name="description" content="دار طين، متجر تجريبي لقطع فخار وسيراميك وخشب مصنوعة بالإيد. مجموعة صغيرة، أعداد محدودة، والطلب بيتبني على واتساب. بيانات ديمو.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bone:#F7F4EE; --paper:#FFFDF9; --ink:#17211C; --pine:#2C4A3E; --pine-d:#1F352C;
+  --sage:#A9BFAF; --brass:#B08A4F; --line:#E3DCD0; --muted:#6B756F;
+  --r:14px; --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bone);color:var(--ink);
+  font-family:'IBM Plex Sans Arabic',system-ui,'Segoe UI',sans-serif;font-size:16.5px;line-height:1.75;
+  -webkit-font-smoothing:antialiased}
+h1,h2,h3,.wm{font-family:'Reem Kufi','IBM Plex Sans Arabic',sans-serif;font-weight:600;line-height:1.25;margin:0}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.lab{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--pine);color:#F7F4EE;
+  border:1.5px solid var(--pine);font-family:inherit;font-size:15.5px;font-weight:500;padding:13px 24px;
+  border-radius:999px;cursor:pointer;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:var(--pine-d);border-color:var(--pine-d)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#CFC6B6}
+.btn.ghost:hover{background:#fff;border-color:var(--ink)}
+.btn.light{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.btn.light:hover{background:#fff;border-color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:2.5px solid var(--brass);outline-offset:3px}
+
+/* header */
+.top{position:sticky;top:0;z-index:60;background:rgba(247,244,238,.93);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:22px;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .wm{font-size:25px;font-weight:700;letter-spacing:-.01em}
+.brand .sub{font-size:9.5px;letter-spacing:.22em;color:var(--muted);border-inline-start:1px solid var(--line);
+  padding-inline-start:12px;line-height:1.5;text-transform:uppercase}
+nav.links{display:flex;gap:26px;margin-inline-start:auto;font-size:15px}
+nav.links a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:1px solid transparent}
+nav.links a:hover{color:var(--ink);border-color:var(--ink)}
+.cartbtn{display:inline-flex;align-items:center;gap:9px;background:none;border:1.5px solid #CFC6B6;
+  color:var(--ink);font-family:inherit;font-size:14.5px;padding:9px 16px;border-radius:999px;cursor:pointer}
+.cartbtn:hover{border-color:var(--ink);background:#fff}
+.cartbtn .n{background:var(--pine);color:#fff;font-size:11.5px;font-weight:600;min-width:19px;height:19px;
+  border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+
+/* demo bar */
+.demobar{background:var(--pine-d);color:#DDE7DF;font-size:12.5px;line-height:1.7}
+.demobar .wrap{padding:9px 22px}
+.demobar b{background:var(--brass);color:#20180C;font-size:10.5px;font-weight:600;padding:2px 8px;
+  border-radius:5px;margin-inline-end:8px;letter-spacing:.06em}
+
+/* hero */
+.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;overflow:hidden;
+  background:var(--pine-d)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero:after{content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(12,20,16,.94) 8%,rgba(12,20,16,.72) 40%,rgba(12,20,16,.28) 76%)}
+.hero .inner{position:relative;z-index:1;width:100%;max-width:var(--max);margin:0 auto;
+  padding:0 22px 46px;color:#F4F1EA}
+.hero .kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.16em;
+  text-transform:uppercase;color:#CBD8CE;margin-bottom:16px}
+.hero .kick i{width:26px;height:1px;background:var(--brass);display:inline-block}
+.hero h1{font-size:clamp(30px,5.2vw,56px);line-height:1.16;max-width:17ch;font-weight:700}
+.hero p{margin:16px 0 26px;font-size:clamp(15px,1.5vw,18px);color:#D6DFD7;max-width:44ch;font-weight:300}
+.hero .cta{display:flex;gap:11px;flex-wrap:wrap}
+
+/* strip */
+.strip{border-bottom:1px solid var(--line);background:var(--paper)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:18px 22px}
+.strip div{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--muted)}
+.strip svg{flex:0 0 auto;color:var(--pine)}
+
+/* collection */
+.sec{padding:64px 0}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  margin-bottom:26px}
+.sechead h2{font-size:clamp(26px,3.2vw,38px);font-weight:600}
+.sechead p{margin:8px 0 0;color:var(--muted);font-size:15px;max-width:52ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{background:none;border:1.5px solid #D8D0C2;color:var(--muted);font-family:inherit;font-size:14px;
+  padding:7px 15px;border-radius:999px;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+
+.feat{display:grid;grid-template-columns:1.15fr 1fr;gap:0;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--r);overflow:hidden;margin-bottom:14px;text-align:inherit;width:100%;padding:0;
+  font-family:inherit;color:inherit;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.feat:hover{border-color:#C9BFAE;box-shadow:0 12px 34px rgba(23,33,28,.07)}
+.feat .ph{aspect-ratio:5/4;overflow:hidden;background:#EDE7DC}
+.feat .ph img{width:100%;height:100%;object-fit:cover;object-position:center 72%;transition:transform .5s ease}
+.feat:hover .ph img{transform:scale(1.03)}
+.feat .txt{padding:30px 32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.feat .txt h3{font-size:clamp(22px,2.4vw,30px)}
+.feat .txt p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  padding:0;text-align:start;font-family:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;
+  transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:#C9BFAE;box-shadow:0 10px 28px rgba(23,33,28,.07)}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:#EDE7DC}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.04)}
+.card .meta{padding:14px 15px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.mat{font-size:11px;letter-spacing:.13em;color:var(--muted);text-transform:uppercase}
+.card h3{font-size:17px;font-weight:600;line-height:1.4}
+.card .row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px}
+.price{font-weight:500;font-size:16px;letter-spacing:.01em}
+.price small{font-size:11.5px;color:var(--muted);font-weight:400}
+.stock{font-size:11.5px;padding:2px 9px;border-radius:999px;border:1px solid}
+.stock.in{color:#2F6B4F;border-color:#BFD8C9;background:#EFF6F1}
+.stock.last{color:#8A6320;border-color:#E3D2B0;background:#FBF4E6}
+.stock.out{color:#8A5B5B;border-color:#E0CBCB;background:#F8EEEE}
+
+/* story */
+.story{background:var(--paper);border-block:1px solid var(--line)}
+.story .grid2{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.story .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:5/4}
+.story .ph img{width:100%;height:100%;object-fit:cover}
+.story h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:14px}
+.story p{color:#4B5550;margin:0 0 14px;font-size:16px}
+.facts{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
+.facts b{display:block;font-family:'Reem Kufi',sans-serif;font-size:24px;font-weight:600}
+.facts span{font-size:12.5px;color:var(--muted)}
+
+/* visit */
+.visit .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 26px 24px}
+.vcard h3{font-size:19px;margin-bottom:12px}
+.vcard .addr{font-size:15.5px;line-height:1.8;color:#3C4642;margin:0 0 10px}
+.vcard .note{font-size:12.5px;color:var(--muted);margin:0}
+.hours{list-style:none;margin:0;padding:0;font-size:14.5px}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.hours li:last-child{border:0}
+.hours .k{color:#3C4642}
+.hours .v{color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* footer */
+footer{background:var(--pine-d);color:#CFDCD3;padding:44px 0 34px;font-size:13.5px;line-height:1.8}
+footer .cols{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+footer .wm{font-family:'Reem Kufi',sans-serif;font-size:22px;color:#F2EFE7;font-weight:700}
+footer .fine{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.13);
+  display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:12px;color:#9FB2A5}
+footer a.credit{color:#E7EFE9;text-decoration:none;border-bottom:1px solid rgba(231,239,233,.4);padding-bottom:1px}
+footer a.credit:hover{border-color:#fff}
+
+/* product sheet */
+dialog.sheet{border:0;padding:0;background:var(--paper);color:var(--ink);border-radius:18px;max-width:880px;
+  width:calc(100% - 32px);box-shadow:0 30px 80px rgba(12,20,16,.32)}
+dialog.sheet::backdrop{background:rgba(12,20,16,.55);backdrop-filter:blur(3px)}
+.sheet .inner{display:grid;grid-template-columns:1fr 1fr}
+.sheet .ph{background:#EDE7DC;aspect-ratio:4/5;overflow:hidden}
+.sheet .ph img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.sheet .body{padding:30px 30px 26px;display:flex;flex-direction:column;gap:10px;position:relative}
+.sheet h3{font-size:26px}
+.sheet .desc{color:#4B5550;font-size:15px;margin:0}
+.sheet dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 4px;font-size:13.5px}
+.sheet dt{color:var(--muted)}
+.sheet dd{margin:0;color:#2C3631}
+.qty{display:inline-flex;align-items:center;border:1.5px solid #D8D0C2;border-radius:999px;overflow:hidden;width:max-content}
+.qty button{background:none;border:0;width:38px;height:38px;font-size:19px;cursor:pointer;color:var(--ink);font-family:inherit}
+.qty button:hover{background:#F1ECE2}
+.qty span{min-width:34px;text-align:center;font-variant-numeric:tabular-nums}
+.sheet .buy{margin-top:auto;padding-top:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.xclose{position:absolute;inset-inline-end:14px;top:12px;background:none;border:0;font-size:26px;line-height:1;
+  color:var(--muted);cursor:pointer;padding:6px;border-radius:8px}
+.sheet .body .xclose{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.xclose:hover{background:#F1ECE2;color:var(--ink)}
+
+/* cart drawer */
+.scrim{position:fixed;inset:0;background:rgba(12,20,16,.5);opacity:0;pointer-events:none;transition:opacity .22s;z-index:70}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(430px,100%);background:var(--bone);
+  z-index:80;display:flex;flex-direction:column;transform:translateX(-102%);transition:transform .26s ease;
+  box-shadow:0 0 60px rgba(12,20,16,.25)}
+[dir="rtl"] .drawer{transform:translateX(-102%)}
+.drawer.on{transform:translateX(0)}
+.drawer header{display:flex;align-items:center;justify-content:space-between;padding:20px 20px 16px;
+  border-bottom:1px solid var(--line)}
+.drawer header h3{font-size:20px}
+.drawer .items{flex:1;overflow:auto;padding:8px 20px}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);
+  align-items:center}
+.ci img{width:64px;height:80px;object-fit:cover;border-radius:8px}
+.ci .nm{font-size:14.5px;font-weight:500;line-height:1.4}
+.ci .pr{font-size:13px;color:var(--muted);margin-top:3px}
+.ci .qty{margin-top:8px;border-width:1px}
+.ci .qty button{width:28px;height:28px;font-size:16px}
+.ci .qty span{min-width:26px;font-size:13.5px}
+.ci .rm{background:none;border:0;color:#8A5B5B;font-size:12px;cursor:pointer;font-family:inherit;padding:4px}
+.empty{color:var(--muted);font-size:14.5px;text-align:center;padding:48px 10px;line-height:1.9}
+.drawer .foot{border-top:1px solid var(--line);padding:16px 20px 22px;background:var(--paper)}
+.totrow{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;margin-bottom:4px}
+.totrow b{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.foot .note{font-size:12px;color:var(--muted);margin:0 0 12px}
+.foot .btn{width:100%}
+.foot .clr{display:block;width:100%;background:none;border:0;color:var(--muted);font-family:inherit;
+  font-size:12.5px;cursor:pointer;margin-top:10px;text-decoration:underline}
+
+/* order dialog */
+dialog.order{border:0;border-radius:18px;padding:0;max-width:520px;width:calc(100% - 32px);
+  background:var(--paper);box-shadow:0 30px 80px rgba(12,20,16,.32)}
+dialog.order::backdrop{background:rgba(12,20,16,.55)}
+.order .hd{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;
+  justify-content:space-between;gap:12px}
+.order .hd h3{font-size:17px}
+.order pre{margin:0;padding:18px 22px;white-space:pre-wrap;font-family:'IBM Plex Sans Arabic',sans-serif;
+  font-size:13.5px;line-height:1.9;background:#F2F7F3;max-height:46vh;overflow:auto;color:#22302A}
+.order .nt{padding:14px 22px 0;font-size:12.5px;color:var(--muted);line-height:1.8}
+.order .ft{padding:16px 22px 20px;display:flex;justify-content:flex-end;gap:10px}
+
+@media (max-width:960px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .feat{grid-template-columns:1fr}
+  .feat .ph{aspect-ratio:5/4}
+  .story .grid2{grid-template-columns:1fr;gap:26px}
+  .visit .cards{grid-template-columns:1fr}
+  .sheet .inner{grid-template-columns:1fr}
+  .sheet .ph{aspect-ratio:5/4}
+  nav.links{display:none}
+  .cartbtn{margin-inline-start:auto}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .sec{padding:44px 0}
+  .hero{min-height:74vh}
+  .hero .inner{padding-bottom:34px}
+  .strip .wrap{grid-template-columns:1fr;gap:10px;padding:14px 22px}
+  .brand .sub{display:none}
+  .sechead{margin-bottom:18px}
+  dialog.sheet{width:100%;max-width:100%;border-radius:18px 18px 0 0;margin:auto 0 0;max-height:92vh}
+  .sheet .body{padding:22px 20px 24px}
+  .sheet .ph{aspect-ratio:4/3}
+  .grid{gap:10px}
+  .card .meta{padding:11px 11px 13px}
+  .card h3{font-size:15px}
+  .price{font-size:14.5px}
+  .stock{font-size:10.5px;padding:2px 7px}
+  footer .cols{flex-direction:column;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="دار طين">
+      <span class="wm">دار طين</span>
+      <span class="sub">Handmade<br>homeware</span>
+    </a>
+    <nav class="links" aria-label="أقسام">
+      <a href="#collection">المجموعة</a>
+      <a href="#story">الحكاية</a>
+      <a href="#visit">الزيارة</a>
+    </nav>
+    <button class="cartbtn" id="openCart" aria-label="السلة">
+      السلة <span class="n" id="cartN">0</span>
+    </button>
+  </div>
+</header>
+
+<div class="demobar" role="note">
+  <div class="wrap"><b>ديمو</b> متجر تجريبي. الأسعار والمخزون والعنوان كلهم بيانات عيّنة، والطلب معاينة بس: مفيش دفع، ومفيش حاجة بتتبعت.</div>
+</div>
+
+<section class="hero" aria-label="الواجهة">
+  <img src="hero.jpg" alt="رفوف فخار وأواني طينية في الورشة">
+  <div class="inner">
+    <div class="kick"><i></i> الدفعة الأولى · صناعة يد</div>
+    <h1>حاجات البيت اللي بتتعمل بالإيد، وتفضل معاك.</h1>
+    <p>فخار وسيراميك وخشب، من ورشة صغيرة على طول الشارع. أعداد محدودة، وكل قطعة بتطلع بشكلها.</p>
+    <div class="cta">
+      <a class="btn light" href="#collection">اتفرج على المجموعة</a>
+      <a class="btn ghost" href="#story" style="color:#F4F1EA;border-color:rgba(244,241,234,.45)">الحكاية</a>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="معلومات سريعة">
+  <div class="wrap">
+    <div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c3 4 3 8 0 12-3-4-3-8 0-12z"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg> تشكيل على الدولاب، قطعة قطعة</div>
+    <div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="7" width="13" height="10" rx="2"/><path d="M15 10h4l3 3v4h-7z"/><circle cx="6" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg> شحن لكل المحافظات</div>
+    <div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 11h20"/></svg> دفع عند الاستلام</div>
+  </div>
+</section>
+
+<main id="top">
+  <section class="sec" id="collection">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <div class="lab" style="margin-bottom:10px">المجموعة</div>
+          <h2>خمس قطع، مفيش نسخة تانية منها</h2>
+          <p>كل قطعة بتتعمل على الدولاب وبتحرق في الورشة، فالأعداد صغيرة. اللي بيخلص بنكتبه هنا ومبنخبيش.</p>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="تصفية بالخامة"></div>
+      <div id="feat"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="sec story" id="story">
+    <div class="wrap">
+      <div class="grid2">
+        <div class="ph"><img src="story.jpg" alt="إيدين بيشكّلوا قطعة طين على الدولاب"></div>
+        <div>
+          <div class="lab" style="margin-bottom:12px">الحكاية</div>
+          <h2>من الدولاب للبيت، على طول.</h2>
+          <p>بدأت الورشة بثلاث أواني على رف واحد. دلوقتي بنعمل قطع للبيت كلها بإيد واحدة، بنفس الطين وبنفس الحرق.</p>
+          <p>مفيش خط إنتاج ولا آلاف نسخة. القطعة بتتاخد وقتها، وده اللي بيخلي كل واحدة مختلفة عن اللي جنبها.</p>
+          <div class="facts">
+            <div><b>5</b><span>قطع في الدفعة</span></div>
+            <div><b>3</b><span>خامات: طين، خشب، زجاج</span></div>
+            <div><b>القاهرة</b><span>الورشة</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <div class="lab" style="margin-bottom:10px">الزيارة</div>
+          <h2>تعالى الورشة، أو خلّينا نوصّلك</h2>
+        </div>
+      </div>
+      <div class="cards">
+        <div class="vcard">
+          <h3>الورشة</h3>
+          <p class="addr">١٤ شارع الجيزة، المعادي، القاهرة<br>الدور الأرضي، الباب الأخضر</p>
+          <p class="note">العنوان عيّنة للديمو، مش مكان حقيقي.</p>
+        </div>
+        <div class="vcard">
+          <h3>المواعيد والتوصيل</h3>
+          <ul class="hours">
+            <li><span class="k">السبت – الخميس</span><span class="v">11:00 ص – 9:00 م</span></li>
+            <li><span class="k">الجمعة</span><span class="v">مقفول</span></li>
+            <li><span class="k">التوصيل</span><span class="v">2 – 4 أيام عمل</span></li>
+            <li><span class="k">الشحن</span><span class="v">بيتحسب حسب المحافظة</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="wm">دار طين</div>
+        <div style="margin-top:6px;color:#9FB2A5">فخار وحاجات مصنوعة بالإيد</div>
+      </div>
+      <div style="max-width:34ch">
+        متجر ديمو اتعمل كنموذج لموقع متجر. الأسعار والمخزون والمواعيد بيانات عيّنة، ومفيش دفع أو طلب بيتم.
+      </div>
+    </div>
+    <div class="fine">
+      <span>صور من Wikimedia Commons بترخيص CC0</span>
+      <span dir="ltr" style="font-size:13px"><a class="credit" href="https://kareemsakroo67-ship-it.github.io/" target="_blank" rel="noopener">Powered by Kareem Sakr</a></span>
+      <span>© 2026</span>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="السلة" aria-hidden="true">
+  <header>
+    <h3>السلة</h3>
+    <button class="xclose" id="closeCart" aria-label="قفل السلة">×</button>
+  </header>
+  <div class="items" id="items"></div>
+  <div class="foot">
+    <div class="totrow"><span>الإجمالي</span><b id="total">0 ج.م</b></div>
+    <p class="note">الشحن بيتحدد حسب المحافظة، وبيتقال قبل التأكيد.</p>
+    <button class="btn" id="checkout">كمّل الطلب</button>
+    <button class="clr" id="clearCart">امسح السلة</button>
+  </div>
+</aside>
+
+<dialog class="sheet" id="sheet">
+  <div class="inner">
+    <div class="ph"><img id="shImg" src="" alt=""></div>
+    <div class="body">
+      <button class="xclose" id="shClose" aria-label="قفل">×</button>
+      <span class="mat" id="shMat"></span>
+      <h3 id="shName"></h3>
+      <div class="price" id="shPrice"></div>
+      <p class="desc" id="shDesc"></p>
+      <dl id="shSpecs"></dl>
+      <div class="buy">
+        <div class="qty" id="shQtyWrap">
+          <button id="qMinus" aria-label="أقل">−</button>
+          <span id="shQty">1</span>
+          <button id="qPlus" aria-label="أكتر">+</button>
+        </div>
+        <button class="btn" id="addBtn">ضيف للسلة</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="order" id="order">
+  <div class="hd">
+    <h3>الرسالة اللي كانت هتتبعت للورشة</h3>
+    <button class="xclose" id="orClose" aria-label="قفل">×</button>
+  </div>
+  <pre id="orMsg"></pre>
+  <p class="nt">في المتجر الحقيقي الرسالة دي بتروح واتساب الورشة بضغطة، والدفع بيتم عند الاستلام. هنا معاينة بس: مفيش رسالة بتتبعت، ومفيش دفع، ومفيش طلب بيتسجل.</p>
+  <div class="ft"><button class="btn" id="orOk">تمام</button></div>
+</dialog>
+
+<script>
+const P=[
+ {id:'p1',name:'طقم أواني سيراميك — 3 قطع',mat:'سيراميك',price:1850,stock:'in',
+  img:'p1.jpg',desc:'ثلاث أواني بغطا، بنفس الطلاء. مناسبة للتوابل أو الزهور المجففة على رف المطبخ.',
+  specs:[['المقاس','22 / 18 / 14 سم'],['الخامة','سيراميك مطلي'],['العناية','غسيل بالإيد']]},
+ {id:'p2',name:'طقم أطباق حجر — 4 قطع',mat:'سيراميك',price:2400,stock:'last',
+  img:'p2.jpg',desc:'أربع قطع بتدرّج واحد، من الطبق الكبير للسلطانية. بتتحمل الفرن والميكرويف.',
+  specs:[['المقاس','28 / 24 / 20 / 16 سم'],['الخامة','حجر مصقول'],['العناية','فرن وميكرويف وغسالة']]},
+ {id:'p3',name:'طبق خشب للفاكهة',mat:'خشب',price:780,stock:'in',
+  img:'p3.jpg',desc:'طبق من قطعة خشب واحدة، بحواف ناعمة وملمس شمع طبيعي. بيتعمّق مع الوقت.',
+  specs:[['المقاس','32 سم قطر'],['الخامة','خشب زان'],['العناية','مسح بمنديل مبلول، بلا نقع']]},
+ {id:'p4',name:'مزهرية زجاج أخضر',mat:'زجاج',price:620,stock:'in',
+  img:'p4.jpg',desc:'زجاج مصبوب بلون أخضر غامق، فاتح من فوق. حط فيها زهور مجففة أو سيبها فاضية.',
+  specs:[['المقاس','26 سم ارتفاع'],['الخامة','زجاج مصبوب'],['العناية','غسيل بالإيد']]},
+ {id:'p5',name:'كوب سيراميك مخطط',mat:'سيراميك',price:380,stock:'in',
+  img:'p5.jpg',desc:'كوب 350 مل بخطوط مصبوغة بالإيد، ودن مريح. بيتحمل الغسالة والسخان.',
+  specs:[['المقاس','350 مل'],['الخامة','سيراميك مطلي'],['العناية','غسالة وسخان']]}
+];
+const STOCK={in:['متوفر','in'],last:['آخر قطعة','last'],out:['خلص','out']};
+const money=n=>n.toLocaleString('en-US')+' ج.م';
+const cart=new Map();
+let filter='الكل', cur=null, curQty=1;
+
+function card(p){
+  const [label,cls]=STOCK[p.stock];
+  return `<button class="card" data-id="${p.id}">
+    <div class="ph"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>
+    <div class="meta"><span class="mat">${p.mat}</span><h3>${p.name}</h3>
+    <div class="row"><span class="price">${money(p.price)}</span><span class="stock ${cls}">${label}</span></div>
+    </div></button>`;
+}
+function featCard(p){
+  return `<button class="feat" data-id="${p.id}">
+    <div class="ph"><img src="${p.img}" alt="${p.name}"></div>
+    <div class="txt">
+      <span class="mat">قطعة الدفعة · ${p.mat}</span>
+      <h3>${p.name}</h3>
+      <p>${p.desc}</p>
+      <div class="row" style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px">
+        <span class="price" style="font-size:19px">${money(p.price)}</span>
+        <span class="stock ${STOCK[p.stock][1]}">${STOCK[p.stock][0]}</span>
+      </div>
+    </div></button>`;
+}
+function render(){
+  const list=P.filter(p=>filter==='الكل'||p.mat===filter);
+  const f=list.find(p=>p.id==='p1')||list[0];
+  document.getElementById('feat').innerHTML=f?featCard(f):'';
+  document.getElementById('grid').innerHTML=list.filter(p=>p!==f).map(card).join('');
+  document.querySelectorAll('[data-id]').forEach(el=>el.onclick=()=>openSheet(el.dataset.id));
+}
+function chips(){
+  const mats=['الكل',...new Set(P.map(p=>p.mat))];
+  document.getElementById('chips').innerHTML=mats.map(m=>
+    `<button class="chip" aria-pressed="${m===filter}" data-mat="${m}">${m}</button>`).join('');
+  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filter=b.dataset.mat;chips();render();});
+}
+function openSheet(id){
+  cur=P.find(p=>p.id===id); curQty=1;
+  const [label,cls]=STOCK[cur.stock];
+  document.getElementById('shImg').src=cur.img;
+  document.getElementById('shImg').alt=cur.name;
+  document.getElementById('shMat').textContent=cur.mat+' · '+label;
+  document.getElementById('shName').textContent=cur.name;
+  document.getElementById('shPrice').innerHTML=money(cur.price);
+  document.getElementById('shDesc').textContent=cur.desc;
+  document.getElementById('shSpecs').innerHTML=cur.specs.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('');
+  document.getElementById('shQty').textContent='1';
+  const add=document.getElementById('addBtn'), qw=document.getElementById('shQtyWrap');
+  if(cur.stock==='out'){add.textContent='خلص — كلّمنا لما ترجع';add.disabled=true;qw.style.display='none';}
+  else{add.textContent='ضيف للسلة';add.disabled=false;qw.style.display='';}
+  document.getElementById('sheet').showModal();
+}
+function cartRender(){
+  const items=[...cart.entries()].map(([id,q])=>({p:P.find(x=>x.id===id),q}));
+  const n=items.reduce((a,i)=>a+i.q,0), t=items.reduce((a,i)=>a+i.p.price*i.q,0);
+  document.getElementById('cartN').textContent=n;
+  document.getElementById('total').textContent=money(t);
+  document.getElementById('items').innerHTML=items.length?items.map(({p,q})=>`
+    <div class="ci"><img src="${p.img}" alt="">
+      <div><div class="nm">${p.name}</div><div class="pr">${money(p.price)}</div>
+        <div class="qty"><button data-dec="${p.id}">−</button><span>${q}</span><button data-inc="${p.id}">+</button></div>
+      </div>
+      <button class="rm" data-rm="${p.id}">شيل</button></div>`).join('')
+    : `<div class="empty">السلة فاضية.<br>اختار قطعة من المجموعة، وهتلاقيها هنا.</div>`;
+  document.querySelectorAll('[data-inc]').forEach(b=>b.onclick=()=>{cart.set(b.dataset.inc,cart.get(b.dataset.inc)+1);cartRender();});
+  document.querySelectorAll('[data-dec]').forEach(b=>b.onclick=()=>{const k=b.dataset.dec,v=cart.get(k)-1;v<=0?cart.delete(k):cart.set(k,v);cartRender();});
+  document.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{cart.delete(b.dataset.rm);cartRender();});
+  document.getElementById('checkout').disabled=!items.length;
+  return items;
+}
+function openCart(){document.getElementById('drawer').classList.add('on');document.getElementById('scrim').classList.add('on');
+  document.getElementById('drawer').setAttribute('aria-hidden','false');cartRender();}
+function closeCart(){document.getElementById('drawer').classList.remove('on');document.getElementById('scrim').classList.remove('on');
+  document.getElementById('drawer').setAttribute('aria-hidden','true');}
+
+document.getElementById('openCart').onclick=openCart;
+document.getElementById('closeCart').onclick=closeCart;
+document.getElementById('scrim').onclick=closeCart;
+document.getElementById('qMinus').onclick=()=>{curQty=Math.max(1,curQty-1);document.getElementById('shQty').textContent=curQty;};
+document.getElementById('qPlus').onclick=()=>{curQty++;document.getElementById('shQty').textContent=curQty;};
+document.getElementById('shClose').onclick=()=>document.getElementById('sheet').close();
+document.getElementById('addBtn').onclick=()=>{if(!cur)return;cart.set(cur.id,(cart.get(cur.id)||0)+curQty);
+  document.getElementById('sheet').close();openCart();};
+document.getElementById('orClose').onclick=()=>document.getElementById('order').close();
+document.getElementById('orOk').onclick=()=>document.getElementById('order').close();
+document.getElementById('clearCart').onclick=()=>{cart.clear();cartRender();};
+document.getElementById('checkout').onclick=()=>{
+  const items=[...cart.entries()].map(([id,q])=>({p:P.find(x=>x.id===id),q}));
+  if(!items.length)return;
+  const t=items.reduce((a,i)=>a+i.p.price*i.q,0);
+  const lines=items.map(({p,q})=>`• ${q} × ${p.name} — ${money(p.price*q)}`).join('\n');
+  document.getElementById('orMsg').textContent=
+`طلب من دار طين — ديمو
+—————————
+${lines}
+—————————
+الإجمالي: ${money(t)}
+الشحن: بيتحدد حسب المحافظة
+الاسم:
+العنوان:
+ملاحظات:
+— دي معاينة، مفيش طلب بيتبعت.`;
+  document.getElementById('order').showModal();
+};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart();});
+chips();render();cartRender();
+</script>
+</body>
+</html>
